@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+header,
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+form {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+}
+
+button {
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #555;
+}
+
+.cocktail-card {
+  background: white;
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.cocktail-card img {
+  width: 200px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
